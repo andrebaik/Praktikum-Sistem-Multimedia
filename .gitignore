@@ -2,3 +2,8 @@ epempeg
 ffmpeg-9.0.2-essentials_build
 pedeep
 *.pdf
+*.venv
+pertemuan_7/*
+UTS/*
+/pertemuan_9/laporan
+/pertemuan_10/laporan
